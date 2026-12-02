@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { SHOP_ITEMS } from '../../design/tokens';
+import { SHOP_ITEMS } from '../../data/shopItems';
 import { CharacterPresetId, ChildProfile, ShopItem } from '../../types/game';
 import { CharacterPresetPicker } from '../molecules/CharacterPresetPicker';
 import { ModalShell } from '../molecules/ModalShell';

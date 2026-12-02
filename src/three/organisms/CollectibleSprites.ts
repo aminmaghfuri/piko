@@ -1,5 +1,5 @@
 import * as THREE from 'three';
-import { CRYSTAL_COLORS, CRYSTAL_SPOTS } from '../../design/tokens';
+import { CRYSTAL_COLORS, CRYSTAL_SPOTS } from '../../data/islands';
 import { generateCrystalQuestions } from '../../systems/quizEngine';
 import { QuizQuestion } from '../../types/game';
 import { getTerrainHeight } from '../atoms/terrainMath';

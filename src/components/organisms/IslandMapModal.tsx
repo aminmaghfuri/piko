@@ -1,5 +1,5 @@
 import React from 'react';
-import { ISLAND_THEMES } from '../../design/tokens';
+import { ISLAND_THEMES } from '../../data/islands';
 import { ChildProfile } from '../../types/game';
 import { IslandCard } from '../molecules/IslandCard';
 import { ModalShell } from '../molecules/ModalShell';

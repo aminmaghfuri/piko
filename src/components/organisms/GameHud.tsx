@@ -1,5 +1,5 @@
 import React from 'react';
-import { ISLAND_THEMES } from '../../design/tokens';
+import { ISLAND_THEMES } from '../../data/islands';
 import { ChildProfile, CompassReadout, TimerState } from '../../types/game';
 import { CompassIndicator } from '../atoms/CompassIndicator';
 import { HudStatBox } from '../atoms/HudStatBox';

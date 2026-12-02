@@ -1,3 +1,13 @@
+export type ActiveModal =
+  | 'none'
+  | 'start'
+  | 'map'
+  | 'shop'
+  | 'switch'
+  | 'assistant'
+  | 'win'
+  | 'feature-request';
+
 export type CharacterPresetId = 'boy' | 'girl' | 'hijab' | 'peci';
 export type HatId = 'cap' | 'crown' | 'prop';
 export type DayPeriod = 'Pagi' | 'Siang' | 'Sore' | 'Malam';

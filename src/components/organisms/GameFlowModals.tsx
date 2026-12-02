@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ISLAND_THEMES } from '../../design/tokens';
+import { ISLAND_THEMES } from '../../data/islands';
 import { ChildProfile } from '../../types/game';
 import { GameButton } from '../atoms/GameButton';
 import { ModalShell } from '../molecules/ModalShell';

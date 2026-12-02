@@ -1,9 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import {
-  CHARACTER_PRESETS,
-  OUTFIT_COLORS,
-  SCHOOL_DAYS,
-} from '../../design/tokens';
+import { CHARACTER_PRESETS, OUTFIT_COLORS } from '../../data/characters';
+import { SCHOOL_DAYS } from '../../data/schedule';
 import {
   CharacterPresetId,
   ChildProfile,

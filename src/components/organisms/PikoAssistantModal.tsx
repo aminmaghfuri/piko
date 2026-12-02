@@ -1,9 +1,6 @@
 import React, { useState } from 'react';
-import {
-  FOCUS_PRESETS,
-  getTodaySchoolDay,
-  SCHOOL_DAYS,
-} from '../../design/tokens';
+import { FOCUS_PRESETS } from '../../data/shopItems';
+import { getTodaySchoolDay, SCHOOL_DAYS } from '../../data/schedule';
 import {
   ChildProfile,
   DayPeriod,

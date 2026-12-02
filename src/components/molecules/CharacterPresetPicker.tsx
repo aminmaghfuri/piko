@@ -1,5 +1,5 @@
 import React from 'react';
-import { CHARACTER_PRESETS, OUTFIT_COLORS } from '../../design/tokens';
+import { CHARACTER_PRESETS, OUTFIT_COLORS } from '../../data/characters';
 import { CharacterPresetId } from '../../types/game';
 import { ColorSwatch } from '../atoms/ColorSwatch';
 

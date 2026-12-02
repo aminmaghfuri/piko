@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
-import { ISLAND_THEMES } from '../../design/tokens';
+import { ISLAND_THEMES } from '../../data/islands';
 import {
   CharacterPresetId,
   CompassReadout,

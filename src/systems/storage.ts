@@ -1,4 +1,4 @@
-import { createDefaultSchoolSchedule, createDefaultTasks } from '../design/tokens';
+import { createDefaultSchoolSchedule, createDefaultTasks } from '../data/schedule';
 import { AppSaveData, ChildProfile, DailyTask, SchoolSubjectItem } from '../types/game';
 
 const STORAGE_KEY = 'pulau_pintar_v5';
